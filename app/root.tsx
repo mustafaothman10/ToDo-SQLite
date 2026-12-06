@@ -8,6 +8,7 @@ import {
 } from "react-router";
 
 import type { Route } from "./+types/root";
+import Navbar from "./NavBar/Navbar";
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -28,7 +29,12 @@ export function Layout({ children }: { children: React.ReactNode }) {
 }
 
 export default function App() {
-  return <Outlet />;
+  return <>
+    <Navbar />
+    <main>
+      <Outlet />
+    </main>
+  </>;
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
