@@ -9,6 +9,11 @@ import {
 
 import type { Route } from "./+types/root";
 import Navbar from "./NavBar/Navbar";
+import stylesheet from "./globals.css?url";
+
+export const links: Route.LinksFunction = () => [
+  { rel: "stylesheet", href: stylesheet },
+];
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
@@ -30,8 +35,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
 export default function App() {
   return <>
-    <Navbar />
+
     <main>
+      <Navbar />
       <Outlet />
     </main>
   </>;
