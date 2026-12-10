@@ -8,7 +8,7 @@ import {
 } from "react-router";
 
 import type { Route } from "./+types/root";
-import Navbar from "./NavBar/Navbar";
+import Navbar from "./components/navbar/Navbar";
 import stylesheet from "./globals.css?url";
 
 export const links: Route.LinksFunction = () => [
