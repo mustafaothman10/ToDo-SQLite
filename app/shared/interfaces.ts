@@ -1,8 +1,9 @@
 export default interface task {
     id: number;
-    participant: number;
+    creator: number;
+    participants?: number[];
     title: string;
-    content: string;
+    content?: string;
     date: string;
     time: string;
 }
@@ -21,4 +22,14 @@ export default interface activityRow {
     action: string;
     date: string;
     time: string;
+}
+
+export default interface project {
+    id: number;
+    title: string;
+    responsible: number;
+    description: string;
+    startDate: string;
+    endDate: string;
+    participants?: number[];
 }
