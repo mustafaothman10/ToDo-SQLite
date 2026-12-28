@@ -1,4 +1,4 @@
-export default interface project {
+export default interface Project {
     id: number;
     title: string;
     responsible: number;
@@ -6,5 +6,6 @@ export default interface project {
     startDate: string;
     endDate: string;
     participants?: number[];
+    status: string;
 }
 

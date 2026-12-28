@@ -1,4 +1,4 @@
-export default interface activity {
+export default interface Activity {
     id: number;
     task: number;
     participant: number;
