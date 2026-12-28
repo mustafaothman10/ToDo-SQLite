@@ -1,6 +1,7 @@
-export default interface participant {
+export default interface Participant {
     id: number;
     name: string;
     email: string;
     phone: string;
+    role: string;
 }
